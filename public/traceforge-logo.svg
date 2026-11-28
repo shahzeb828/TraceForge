@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">TraceForge</title>
+  <desc id="desc">TraceForge audit evidence logo</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#17133c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="48" fill="url(#bg)"/>
+  <path d="M54 66h132M54 120h132M54 174h132" stroke="#334155" stroke-width="8" stroke-linecap="round"/>
+  <path d="M72 66v108M120 66v108M168 66v108" stroke="#1e293b" stroke-width="5"/>
+  <circle cx="72" cy="66" r="13" fill="url(#accent)"/>
+  <circle cx="120" cy="120" r="13" fill="url(#accent)"/>
+  <circle cx="168" cy="174" r="13" fill="url(#accent)"/>
+  <path d="M72 66l48 54 48 54" fill="none" stroke="url(#accent)" stroke-width="8" stroke-linecap="round"/>
+  <text x="120" y="216" text-anchor="middle" fill="#f8fafc" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">TF</text>
+</svg>

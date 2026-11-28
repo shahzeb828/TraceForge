@@ -1,0 +1,23 @@
+Software Requirements Specification - Account and Orders
+
+Purpose: Demonstration input for TraceForge requirement extraction and test generation.
+
+1. Authentication requirements
+
+FR-AUTH-01: The system shall allow registered users to sign in using a verified email address and password.
+FR-AUTH-02: The system must lock an account for 15 minutes after five consecutive failed login attempts.
+FR-AUTH-03: Users shall reset a forgotten password through a single-use email link that expires after 30 minutes.
+
+2. Order requirements
+
+FR-ORD-01: An authenticated customer shall add available products to a shopping cart and update quantities between 1 and 10.
+FR-ORD-02: The system shall prevent checkout when any cart item is out of stock and display the affected product.
+
+3. Payment requirements
+
+FR-PAY-01: The system must submit the final order total to the payment gateway and create an order only after payment authorization succeeds.
+FR-PAY-02: If the payment gateway is unavailable, the system shall preserve the cart and show a retryable error without creating an order.
+
+4. Notification requirement
+
+FR-NOT-01: The system should quickly send an order confirmation email after a successful purchase.

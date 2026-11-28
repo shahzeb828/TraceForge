@@ -1,0 +1,20 @@
+Software Requirements Specification - Patient Monitoring Demo
+
+Purpose: Demonstration input for a regulated-software style workflow. This is fictional training data and is not a clinical specification.
+
+1. Sensor and display requirements
+
+FR-SENS-01: The monitor shall display the patient's heart rate in beats per minute after a valid sensor signal is received.
+FR-SENS-02: The monitor shall refresh the displayed heart rate at least once every 2 seconds while monitoring is active.
+FR-SENS-03: The monitor shall show a signal-loss message within 5 seconds when the sensor signal is unavailable.
+
+2. Alarm requirements
+
+FR-ALRM-01: The monitor shall generate a high-priority alarm when heart rate remains above the configured upper limit for 10 seconds.
+FR-ALRM-02: An authorised clinician shall be able to silence an active alarm for 120 seconds.
+FR-ALRM-03: The monitor shall continue recording sensor data while an alarm is silenced.
+
+3. Access and records requirements
+
+FR-USER-01: The system shall require an authenticated clinician before changing alarm limits.
+FR-DATA-01: The system shall retain monitoring records for at least 30 days and identify each record by patient and session.

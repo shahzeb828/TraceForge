@@ -1,0 +1,20 @@
+Software Requirements Specification - College Library Portal
+
+Purpose: Demonstration input for a student information system with search, borrowing, and notifications.
+
+1. Search requirements
+
+FR-SEARCH-01: The portal shall allow a student to search the catalogue by title, author, or ISBN.
+FR-SEARCH-02: The portal shall return search results within 3 seconds for a catalogue containing up to 100000 books.
+FR-SEARCH-03: The portal shall show an unavailable status when every copy of a selected book is already borrowed.
+
+2. Borrowing requirements
+
+FR-BORROW-01: An authenticated student shall borrow at most 5 books at one time.
+FR-BORROW-02: The portal shall prevent a student with overdue books from borrowing another book.
+FR-BORROW-03: The portal shall record the borrow date and due date after a successful checkout.
+
+3. Notification requirements
+
+FR-NOTIFY-01: The portal shall send a due-date reminder email 2 days before a borrowed book is due.
+FR-NOTIFY-02: If email delivery fails, the portal shall retain the reminder as pending and show the delivery status to a librarian.

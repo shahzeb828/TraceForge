@@ -1,0 +1,3 @@
+FR-PROF-01: The system shall allow an authenticated user to update a display name between 3 and 40 characters.
+FR-PROF-02: The system must reject a display name that contains unsupported control characters.
+FR-PROF-03: The system shall show the saved display name on the user profile after a successful update.

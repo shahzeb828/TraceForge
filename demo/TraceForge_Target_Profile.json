@@ -1,0 +1,11 @@
+{
+  "applicationName": "TraceForge demo portal",
+  "baseUrl": "http://localhost:3001",
+  "routeHints": {
+    "Authentication": "/",
+    "Orders": "/",
+    "Payments": "/"
+  },
+  "locatorHints": {},
+  "note": "Enter applicationName and baseUrl in Workspace > Optional AI enrichment and execution target. The current UI does not expose route and locator fields, so this file documents the optional target profile for the live demo."
+}
